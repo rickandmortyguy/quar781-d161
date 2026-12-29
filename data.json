@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.1",
   "v-type": "Minor update",
-  "desc": "Refreshed A.123 server findings and operated sprites. Animations are now much cleaner with the new ANI.1P system. Added new character."
+  "desc": "Added version checking and polished menu"
 }
