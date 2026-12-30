@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.2",
   "v-type": "Minor update",
-  "desc": "Added version checking and polished menu"
+  "desc": "Added loading screen, quick tutorial, and adjusted fonts for update check. Fixed bug where window would not show icon."
 }
